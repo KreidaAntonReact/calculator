@@ -1,4 +1,4 @@
-import { orders } from "./mock/index";
-import { printOrder } from "./model/index";
+import { orders } from "./mock/index.ts";
+import { printOrder } from "./model/index.ts";
 
 orders.forEach(printOrder);

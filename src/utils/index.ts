@@ -1,1 +1,1 @@
-export { isPickupMethod } from './is-pickup-method';
+export { isPickupMethod } from './is-pickup-method.ts';

@@ -1,5 +1,5 @@
-import type { IOrder } from "../interfaces/index";
-import { isPickupMethod } from "../utils/is-pickup-method";
+import type { IOrder } from "../interfaces/index.ts";
+import { isPickupMethod } from "../utils/is-pickup-method.ts";
 
 interface ICalculateOrderResponse {
     total: number;

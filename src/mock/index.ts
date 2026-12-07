@@ -1,1 +1,1 @@
-export { orders } from './orders';
+export { orders } from './orders.ts';

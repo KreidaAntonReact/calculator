@@ -1,5 +1,5 @@
-import type { IOrder } from "../interfaces/order";
-import { calculateOrder } from "./calculate-order";
+import type { IOrder } from "../interfaces/order.ts";
+import { calculateOrder } from "./calculate-order.ts";
 
 export const printOrder = (order: IOrder): void => {
     const { name } = order;

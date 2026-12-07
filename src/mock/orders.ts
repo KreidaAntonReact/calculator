@@ -1,4 +1,4 @@
-import { IOrder } from "../interfaces/index";
+import type { IOrder } from "../interfaces/index.ts";
 
 export const orders: IOrder[] = [
     {
