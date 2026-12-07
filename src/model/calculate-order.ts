@@ -11,18 +11,14 @@ interface ICalculateOrderResponse {
 export const calculateOrder = (order: IOrder): ICalculateOrderResponse => {
     const { price, count, isUrgent, method } = order;
 
-    const answer: ICalculateOrderResponse = {
-        total: 0,
-        subtotal: 0,
-        delivery: 0,
-        urgency: 0,
-    };
+    const subtotal = price * count;
+    const delivery = method === "pickup" ? 0 : 300;
+    const urgency = isUrgent ? 500 : 0;
 
-    answer.subtotal = count * price;
-    answer.delivery = isPickupMethod(method) ? 0 : 300;
-    answer.urgency = isUrgent ? 500 : 0;
-
-    answer.total = answer.subtotal + answer.delivery + answer.urgency;
-
-    return answer;
+    return {
+        subtotal,
+        delivery,
+        urgency,
+        total: subtotal + delivery + urgency
+    }
 }
