@@ -1,4 +1,4 @@
-import { IOrder } from "../interfaces/order";
+import { IOrder } from "../interfaces/index";
 
 export const orders: IOrder[] = [
     {
