@@ -14,5 +14,19 @@ export const orders: IOrder[] = [
         isUrgent: true,
         method: 'courier',
         count: 2,
+    },
+    {
+        name: 'Значок',
+        price: 150,
+        isUrgent: false,
+        method: 'pickup',
+        count: 0,
+    },
+    {
+        name: 'Плакат',
+        price: -100,
+        isUrgent: false,
+        method: 'courier',
+        count: 1,
     }
 ];
