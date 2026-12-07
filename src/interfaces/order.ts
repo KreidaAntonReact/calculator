@@ -5,4 +5,5 @@ export interface IOrder {
     price: number;
     method: TDeliveryMethod;
     isUrgent: boolean;
+    count: number;
 }
