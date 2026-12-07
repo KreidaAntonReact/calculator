@@ -12,7 +12,7 @@ export const calculateOrder = (order: IOrder): ICalculateOrderResponse => {
     const { price, count, isUrgent, method } = order;
 
     const subtotal = price * count;
-    const delivery = method === "pickup" ? 0 : 300;
+    const delivery = isPickupMethod(method) ? 0 : 300;
     const urgency = isUrgent ? 500 : 0;
 
     return {

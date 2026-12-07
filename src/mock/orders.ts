@@ -2,14 +2,14 @@ import type { IOrder } from "../interfaces/index.ts";
 
 export const orders: IOrder[] = [
     {
-        name: 'Sticker pack',
+        name: 'Набор стикеров',
         price: 250,
         isUrgent: false,
         method: 'pickup',
         count: 4,
     },
     {
-        name: 'T-shirt',
+        name: 'Футболка',
         price: 1200,
         isUrgent: true,
         method: 'courier',
